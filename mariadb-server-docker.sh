@@ -16,4 +16,4 @@ mariadb:10.11.5 --port 3307 # 10.11 LTS
 
 sleep 10
 
-docker logs mariadb_server 2>&1 | grep "GENERATED ROOT PASSWORD"
+docker logs mariadb 2>&1 | grep "GENERATED ROOT PASSWORD"
