@@ -1,7 +1,5 @@
 mkdir -p ./data
 
-docker pull mariadb:10.10
-
 docker stop mariadb
 docker rm mariadb
 
