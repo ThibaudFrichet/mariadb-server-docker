@@ -14,7 +14,7 @@ docker run --detach --restart always \
 -v $(pwd)/data:/var/lib/mysql \
 -p 3307:3307 \
 --network=mariadb \
-mariadb:10.10 --port 3307
+mariadb:10.11.5 --port 3307 # 10.11 LTS
 
 sleep 10
 
