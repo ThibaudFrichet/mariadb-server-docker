@@ -10,7 +10,7 @@ docker run --detach --restart always \
 --name mariadb \
 --env MARIADB_RANDOM_ROOT_PASSWORD=true \
 -v $(pwd)/data:/var/lib/mysql \
--p 3307:3307 \
+-p 127.0.0.1:3307:3307 \
 --network=mariadb \
 mariadb:10.11.5 --port 3307 # 10.11 LTS
 
